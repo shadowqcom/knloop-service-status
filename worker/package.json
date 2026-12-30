@@ -12,7 +12,7 @@
     "deploy:dry": "npm run build:web && wrangler deploy --dry-run"
   },
   "dependencies": {
-    "hono": "^4.13.16"
+    "hono": "^4.13.28"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261104.1",
